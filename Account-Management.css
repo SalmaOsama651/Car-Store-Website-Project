@@ -1,0 +1,398 @@
+/* --- CSS Reset & Global Variables (LIGHT THEME) --- */
+:root {
+    --color-light-bg: #ffffff;
+    --color-card-bg: #f8f8f8;
+    --color-border: #e0e0e0;
+    
+    /* UPDATED: New Accent Color */
+    --color-accent-base: #950045; /* New purple-red color */
+    --color-accent-hover: #7b003a; /* Darker version for hover states */
+    
+    --color-accent: var(--color-accent-base); /* Using new color for the main accent */
+    --color-text-dark: #1a1a1a; /* Main text color: Dark */
+    --color-text-gray: #555555; /* General text color */
+    --color-text-light-gray: #777777;
+    --max-width: 1280px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    /* Only keeping colors that reference variables defined above */
+    background-color: var(--color-light-bg);
+    color: var(--color-text-dark);
+    line-height: 1.5;
+}
+
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+/* --- Header & Navigation (TRANSPARENT GREY) --- */
+.header {
+    background-color: rgba(220, 220, 220, 0.7); 
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #cccccc;
+    position: relative;
+    top: 0;
+    z-index: 10;
+    width: 100%;
+    backdrop-filter: blur(5px);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+/* New Logo Styling */
+.logo {
+    /* Container for the logo image */
+    height: 30px; /* Adjusted height to match common header size */
+    display: flex;
+    align-items: center;
+}
+
+.logo-image {
+    height: 100%; /* Make image fill the logo container height */
+    width: auto;
+}
+
+/* Special Text Logo Styling */
+.logo-text {
+    /* Using a bold, capitalized font to mimic the image structure */
+    font-family: Arial, sans-serif; 
+    font-weight: 900;
+    font-size: 1.5rem;
+    color: #444; /* Base dark color */
+    text-transform: uppercase;
+    
+    /* Text Shadow to simulate 3D/Metallic Effect */
+    text-shadow: 
+        0 1px 0 #fff, 
+        0 2px 0 #bbb, 
+        0 3px 0 #aaa, 
+        0 4px 0 #999,
+        0 5px 10px rgba(0, 0, 0, 0.5);
+    letter-spacing: 0.1em;
+}
+
+/* Grouping Navigation and Search for layout */
+.header-right-group {
+    display: flex;
+    align-items: center;
+    gap: 2rem; /* Space between navigation group and search icon */
+}
+
+/* New Compact Navigation Styling */
+.header-nav-new {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem; /* space between links */
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.header-nav-new .nav-item {
+    color: var(--color-text-gray);
+    text-decoration: none;
+    transition: color 0.3s;
+    /* Style to make text look like small icons/buttons */
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.25rem 0; /* Padding for hover effect */
+}
+
+.header-nav-new .nav-item:hover,
+.header-nav-new .nav-item.active {
+    color: var(--color-accent); /* ACCENT on hover/active */
+    background-color: transparent; /* Ensure no background glow */
+}
+
+/* Search Icon Styling */
+.search-icon-link {
+    color: var(--color-text-dark);
+    text-decoration: none;
+    padding: 0.25rem;
+    transition: color 0.3s;
+}
+
+.search-icon-link:hover {
+    color: var(--color-accent); /* ACCENT on hover */
+}
+
+/* --- Removed old .header-nav styles --- */
+.logo-red,
+.header-nav,
+.header-nav a,
+.header-nav a::after,
+.header-nav a:hover,
+.header-nav a.active { display: none; }
+
+.header-nav-new {
+    /* Ensure navigation is displayed */
+    display: flex;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f3f3f7;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.page-layout {
+    display: flex;
+    align-items: flex-start;
+    background-color: white;
+    /* padding-top: 90px; */
+    /* min-height: 100vh; */
+}
+
+/* Sidebar */
+.sidebar {  
+    position: sticky;
+    top: 0;  
+    left: 10px;
+    width: 380px;
+    height: 100vh;
+    /* height: fit-content; */
+    background: #f8f9fa;
+    border-right: 1px solid #ddd;
+    padding: 30px;
+    /* flex-shrink: 0; */
+}
+
+.sidebar h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.profile-tab {
+  background: #950045;
+  padding: 10px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.account-details {
+    color: #323842;
+}
+
+.account-details p {
+  margin-bottom: 20px;
+}
+
+.actions-box {
+  border: 1px solid #383838;
+  border-radius: 8px;
+  padding: 20px;
+  background: #f3f4f6;
+}
+
+h3{
+    color: #171a1f;
+    font-size: 24px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+}
+
+.action-block {
+  border: 0.5px solid #383838;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  background: #f3f4f6;
+  color: #323842;
+}
+
+.action-head {
+  color: #950045; 
+  font-weight: bold; 
+  display: flex;
+}
+
+.action-head img {
+  width: 50px; 
+  height: 50px; 
+  margin-right: 5px; 
+  margin-top: -10px; 
+  margin-left: -10px;
+}
+
+.action-btn {
+  background: #950045;
+  color: white;
+  /* font-weight: 500; */
+  /* padding: 10px 20px; */
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  /* margin-bottom: 30px; */
+  width: 160px;
+  height: 40px;
+  display: block;
+  margin: 0 auto;
+}
+
+.action-btn:hover {
+    background-color: #838181;
+    transition: background-color 0.3s ease;
+}
+
+/* Main content */
+.main {
+  flex: 1;
+  padding: 40px;
+  background-color: white;
+  /* margin-left: 350px; */
+}
+
+.card {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  max-width: 900px;
+  margin: auto;
+  border: 3px solid #eeedf2;
+}
+
+.card p {
+  color: #323842;
+}
+
+.avatar-box {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.avatar-box img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.change-avatar-btn {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background: #1A1A1A;
+  border: 1px solid #383838;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.change-avatar-btn:hover {
+    background: #555;
+    transform: scale(1.05);
+}
+
+label {
+  font-weight: 520;
+  display: block;
+  margin-bottom: 6px;
+  margin-top: 20px;
+  color: #171a1f;
+  font-size: 15px;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #f3f4f6;
+  background: #f3f4f6;
+  color: #9095a0;
+}
+
+.btns {
+  margin-top: 30px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+}
+
+.cancel-btn {
+  background: #1A1A1A;
+  color: white;
+  border: 1px solid #383838;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cancel-btn:hover {
+    background-color: #555; 
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+.save-btn {
+  background: #950045;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+    background-color: #c67c9f;
+    transform: scale(1.03);
+    transition: all 0.3s ease;
+}
+
+.footer {
+    text-align: center;
+    padding: 1.5rem 0;
+    color: var(--color-text-light-gray);
+    border-top: 1px solid var(--color-border);
+    font-size: 0.875rem;
+    /* background-color: #f8f9fa; */
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.footer-links a {
+    color: var(--color-text-gray);
+    text-decoration: none;
+    transition: color 0.3s;
+    padding: 0.25rem 0; 
+}
+
+.footer-links a:hover,
+.footer-links a.active {
+    color: var(--color-accent);
+    background-color: transparent;
+}
