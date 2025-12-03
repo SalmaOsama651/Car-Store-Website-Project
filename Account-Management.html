@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account Management</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin">
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="Account-Management.css">
+</head>
+
+<body>
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+        <div class="header-content">
+
+            <!-- Logo Section -->
+            <div class="logo">
+                <img src="./media/logo.png" alt="HEXA XOTICS Logo" class="logo-image">
+                <div class="logo-text">HEXA XOTICS</div>
+            </div>
+
+            <!-- Navbar + Search -->
+            <div class="header-right-group">
+
+                <nav class="header-nav-new">
+
+                    <a href="#" class="nav-item">
+                        <!-- Shop Icon -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <path d="M16 10a4 4 0 0 1-8 0"></path>
+                        </svg>
+                        Shop</a>
+
+                    <a href="#" class="nav-item">
+                        <!-- Buy Icon -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        Buy</a>
+
+                    <a href="#" class="nav-item">
+                        <!-- Account Icon -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                        Account</a>
+
+                    <a href="#" class="nav-item active">
+                        <!-- About Icon -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="12" y1="16" x2="12" y2="12"></line>
+                            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                        </svg>
+                        About Us</a>
+                </nav>
+
+                <a href="#" class="search-icon-link">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-layout">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+
+            <div class="profile-tab">
+                <img style="width: 18px; height: 18px; margin-left: 10px; margin-top: 5px; margin-right: 10px;" 
+                src="./media/profile-icon.png" alt="">
+                 Profile
+            </div>
+
+            <div class="actions-box">
+                <h3>Account Actions</h3>
+                <div class="account-details">
+                    <p>Carefully manage critical actions related to your Legends Exotics account.</p>
+
+                    <div class="action-block">
+                        <div class="action-head">
+                           <img src="media/alert sign1.png" alt="">
+                           <p style="margin-top: 5px; margin-bottom: 5px;">Log out</p>
+                        </div>
+                        <p style="color: #9095a0; margin-bottom: 5px;">You will need to log back in to access your Hexa Xotics account.</p>
+                    </div>
+                    <button class="action-btn">Log out</button>
+
+                    <div class="action-block">
+                        <div class="action-head">
+                           <img src="media/alert sign1.png" alt="">
+                           <p style="margin-top: 5px; margin-bottom: 5px;">Delete Account</p>
+                        </div>
+                        <p style="color: #9095a0; margin-bottom: 5px;">Permanently delete your Hexa Xotics account and all associated data. This action is irreversible.</p>
+                    </div>
+                    <button class="action-btn">Delete Account</button> 
+                </div>
+            </div>         
+        </div>
+    
+        <!-- Main Content -->
+        <div class="main">
+
+            <h1 style="padding-bottom: 20px; padding-left: 100px; color: #171a1f;">Account Management</h1>
+
+            <div class="card">
+                <h2 style="color: #171a1f;">Profile Information</h2>
+                <p style="margin-bottom: 20px;">Update your personal details and communication preferences.</p>
+
+                    <div class="avatar-box">
+                        <img src="media/photo.jpg" alt="avatar">
+                        <button class="change-avatar-btn">Change Avatar</button>
+                    </div>  
+
+                <label>Name</label>
+                <input type="text" value="Alexander Volkov" />
+
+                <label>Email</label>
+                <input type="email" value="alex.volkov@hexaxotics.com" />
+
+                <label>Phone Number</label>
+                <input type="text" value="+1 (555) 123-4567" />
+
+                <label>Preferred Communication</label>
+                <select>
+                    <option value="email">Email</option>
+                    <option value="phone">Phone Calls</option>
+                    <option value="whatsapp">WhatsApp</option>
+                </select>
+
+                <div class="btns">
+                    <button class="cancel-btn">Cancel</button>
+                    <button class="save-btn">Save Changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <p>&copy; 2025 HEXA XOTICS. All rights reserved.</p>
+
+        <div class="footer-links">
+            <a href="/privacy-policy">Privacy Policy</a>
+            <a href="/terms-of-service">Terms of Service</a>
+            <a href="/contact-us">Contact Us</a>
+        </div>
+    </footer>
+</body>
+</html>
